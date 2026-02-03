@@ -1,13 +1,24 @@
 Welcome to the -Bank-Star wiki!
-
-Project developers:
-Vasechko Maria,
-Lukin Ivan.
-
-Technical author:
-Nina.
-
-QA engineer:
-Avtandil Abuildin
-
 Credit product recommendation service for bank users
+# 🏦 Сервис рекомендаций банковских продуктов
+
+**Версия:** 1.0.0  
+**Статус:** В разработке  
+
+## 📋 Краткое описание
+Сервис для персонализированных рекомендаций банковских продуктов на основе анализа транзакций.
+
+## 👥 Команда 26.02.2026-03.02.2026
+- **Техлид:** [@Lutrix79] - архитектура, код-ревью
+- **Разработчик:** [@Vasechko-M] - реализация бизнес-логики
+- **Тестировщик:** [@avtandilabildin2] - тестирование, качество
+- **Документатор:** [@ninanikolaevna] - документация, вики
+
+
+## 🛠️ Технологии
+- Java 17
+- Spring Boot 3.x
+- H2 Database
+- JdbcTemplate
+- Maven
+- JUnit 5 + Mockito
